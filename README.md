@@ -5,7 +5,7 @@ Bu repo, **Türkiye'deki aktif ısı noktalarını** NASA FIRMS (Fire Informatio
 Her nokta bir uydu pikselinin merkezidir; çoğu bitki örtüsü yangınıdır ama sanayi tesisi gibi sabit ısı kaynakları da görünebilir. Aynı yangın birden çok uydu ve noktada yer alabilir.
 
 ## Son 24 Saatin Verileri
-### Son Güncelleme: 2026-12-17 17:23:52 (UTC)
+### Son Güncelleme: 2026-12-17 23:13:53 (UTC)
 
 | Koordinatlar (Enlem, Boylam) | Tarih ve Saat (UTC) | Parlaklık Sıcaklığı (K) | FRP (MW) | Güven Seviyesi | Gündüz/Gece |
 |-----------------------------|----------------|----------|-----|----------------|-------------|
@@ -13,9 +13,9 @@ Her nokta bir uydu pikselinin merkezidir; çoğu bitki örtüsü yangınıdır a
 | [41.07922, 27.02968](https://www.google.com/maps?q=41.07922,27.02968) | 2026-12-17 11:36 | 344.62 | 15.69 | Orta | Gündüz |
 | [39.954, 26.18837](https://www.google.com/maps?q=39.954,26.18837) | 2026-12-17 11:36 | 327.42 | 2.3 | Orta | Gündüz |
 | [39.77566, 26.38455](https://www.google.com/maps?q=39.77566,26.38455) | 2026-12-17 11:36 | 335.81 | 3.88 | Orta | Gündüz |
-| [39.90872, 31.80868](https://www.google.com/maps?q=39.90872,31.80868) | 2026-12-17 11:34 | 340.12 | 6.46 | Orta | Gündüz |
-| [36.71695, 36.20307](https://www.google.com/maps?q=36.71695,36.20307) | 2026-12-17 11:34 | 328.39 | 2.9 | Orta | Gündüz |
 | [39.13928, 28.96848](https://www.google.com/maps?q=39.13928,28.96848) | 2026-12-17 11:34 | 333.23 | 4.26 | Orta | Gündüz |
+| [36.71695, 36.20307](https://www.google.com/maps?q=36.71695,36.20307) | 2026-12-17 11:34 | 328.39 | 2.9 | Orta | Gündüz |
+| [39.90872, 31.80868](https://www.google.com/maps?q=39.90872,31.80868) | 2026-12-17 11:34 | 340.12 | 6.46 | Orta | Gündüz |
 | [37.18257, 35.98304](https://www.google.com/maps?q=37.18257,35.98304) | 2026-12-17 11:34 | 327.28 | 2.38 | Orta | Gündüz |
 | [37.16525, 35.99471](https://www.google.com/maps?q=37.16525,35.99471) | 2026-12-17 11:34 | 330.12 | 6.35 | Orta | Gündüz |
 | [36.78505, 28.7993](https://www.google.com/maps?q=36.78505,28.7993) | 2026-12-17 11:34 | 327.85 | 5.06 | Orta | Gündüz |
@@ -32,16 +32,16 @@ Her nokta bir uydu pikselinin merkezidir; çoğu bitki örtüsü yangınıdır a
 | [37.19653, 40.2434](https://www.google.com/maps?q=37.19653,40.2434) | 2026-12-17 09:53 | 338.52 | 5.55 | Orta | Gündüz |
 | [37.15748, 40.27349](https://www.google.com/maps?q=37.15748,40.27349) | 2026-12-17 09:53 | 337.34 | 4.2 | Orta | Gündüz |
 | [39.86331, 26.24404](https://www.google.com/maps?q=39.86331,26.24404) | 2026-12-17 00:56 | 306.09 | 1.28 | Orta | Gece |
-| [38.42343, 27.21602](https://www.google.com/maps?q=38.42343,27.21602) | 2026-12-17 00:56 | 296.82 | 0.97 | Orta | Gece |
-| [39.86234, 26.24441](https://www.google.com/maps?q=39.86234,26.24441) | 2026-12-17 00:56 | 297.14 | 1.1 | Orta | Gece |
-| [39.11546, 27.52735](https://www.google.com/maps?q=39.11546,27.52735) | 2026-12-17 00:56 | 297.25 | 0.78 | Orta | Gece |
 | [39.11354, 27.51248](https://www.google.com/maps?q=39.11354,27.51248) | 2026-12-17 00:56 | 296.35 | 0.82 | Orta | Gece |
-| [38.75054, 26.93688](https://www.google.com/maps?q=38.75054,26.93688) | 2026-12-17 00:56 | 300.34 | 1.06 | Orta | Gece |
+| [39.86234, 26.24441](https://www.google.com/maps?q=39.86234,26.24441) | 2026-12-17 00:56 | 297.14 | 1.1 | Orta | Gece |
+| [38.42343, 27.21602](https://www.google.com/maps?q=38.42343,27.21602) | 2026-12-17 00:56 | 296.82 | 0.97 | Orta | Gece |
 | [38.73129, 26.96345](https://www.google.com/maps?q=38.73129,26.96345) | 2026-12-17 00:56 | 299.9 | 0.93 | Orta | Gece |
+| [38.75054, 26.93688](https://www.google.com/maps?q=38.75054,26.93688) | 2026-12-17 00:56 | 300.34 | 1.06 | Orta | Gece |
+| [39.11546, 27.52735](https://www.google.com/maps?q=39.11546,27.52735) | 2026-12-17 00:56 | 297.25 | 0.78 | Orta | Gece |
 | [38.42774, 27.21746](https://www.google.com/maps?q=38.42774,27.21746) | 2026-12-17 00:13 | 311.72 | 1.59 | Orta | Gece |
-| [39.11604, 27.52666](https://www.google.com/maps?q=39.11604,27.52666) | 2026-12-17 00:13 | 320.67 | 1.51 | Orta | Gece |
 | [37.25493, 30.4426](https://www.google.com/maps?q=37.25493,30.4426) | 2026-12-17 00:13 | 309.54 | 1.93 | Orta | Gece |
 | [36.26125, 33.72853](https://www.google.com/maps?q=36.26125,33.72853) | 2026-12-17 00:13 | 301.06 | 0.57 | Orta | Gece |
+| [39.11604, 27.52666](https://www.google.com/maps?q=39.11604,27.52666) | 2026-12-17 00:13 | 320.67 | 1.51 | Orta | Gece |
 | [37.77343, 27.43691](https://www.google.com/maps?q=37.77343,27.43691) | 2026-12-17 00:13 | 297.01 | 0.79 | Orta | Gece |
 | [37.86469, 29.37083](https://www.google.com/maps?q=37.86469,29.37083) | 2026-12-17 00:13 | 296.17 | 0.41 | Orta | Gece |
 | [39.1149, 27.51267](https://www.google.com/maps?q=39.1149,27.51267) | 2026-12-17 00:13 | 305.79 | 0.93 | Orta | Gece |
@@ -70,12 +70,9 @@ Her nokta bir uydu pikselinin merkezidir; çoğu bitki örtüsü yangınıdır a
 | [38.75238, 26.93702](https://www.google.com/maps?q=38.75238,26.93702) | 2026-12-16 23:16 | 297.31 | 1.09 | Orta | Gece |
 | [38.73015, 26.93062](https://www.google.com/maps?q=38.73015,26.93062) | 2026-12-16 23:16 | 301.23 | 1.11 | Orta | Gece |
 | [38.42751, 27.2184](https://www.google.com/maps?q=38.42751,27.2184) | 2026-12-16 23:16 | 296.78 | 1.65 | Orta | Gece |
-| [37.33685, 40.80288](https://www.google.com/maps?q=37.33685,40.80288) | 2026-12-16 23:16 | 307.73 | 1.84 | Orta | Gece |
-| [36.26267, 33.73069](https://www.google.com/maps?q=36.26267,33.73069) | 2026-12-16 23:16 | 314.3 | 2.94 | Orta | Gece |
 | [36.87003, 34.76456](https://www.google.com/maps?q=36.87003,34.76456) | 2026-12-16 23:16 | 306.27 | 1.77 | Orta | Gece |
-| [41.36956, 27.89808](https://www.google.com/maps?q=41.36956,27.89808) | 2026-12-16 23:13 | 299.3 | 0.88 | Orta | Gece |
-| [41.17628, 32.63385](https://www.google.com/maps?q=41.17628,32.63385) | 2026-12-16 23:13 | 308.66 | 2.72 | Orta | Gece |
-| [41.17205, 32.63324](https://www.google.com/maps?q=41.17205,32.63324) | 2026-12-16 23:13 | 295.43 | 1.05 | Orta | Gece |
+| [36.26267, 33.73069](https://www.google.com/maps?q=36.26267,33.73069) | 2026-12-16 23:16 | 314.3 | 2.94 | Orta | Gece |
+| [37.33685, 40.80288](https://www.google.com/maps?q=37.33685,40.80288) | 2026-12-16 23:16 | 307.73 | 1.84 | Orta | Gece |
 
 ## Yazar
 
