@@ -5,7 +5,7 @@ Bu repo, **Türkiye'deki aktif ısı noktalarını** NASA FIRMS (Fire Informatio
 Her nokta bir uydu pikselinin merkezidir; çoğu bitki örtüsü yangınıdır ama sanayi tesisi gibi sabit ısı kaynakları da görünebilir. Aynı yangın birden çok uydu ve noktada yer alabilir.
 
 ## Son 24 Saatin Verileri
-### Son Güncelleme: 2026-12-28 12:36:42 (UTC)
+### Son Güncelleme: 2026-12-29 00:20:08 (UTC)
 
 Son 24 saatte Türkiye'de aktif ısı noktası tespit edilmedi.
 
