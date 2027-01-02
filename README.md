@@ -5,23 +5,29 @@ Bu repo, **Türkiye'deki aktif ısı noktalarını** NASA FIRMS (Fire Informatio
 Her nokta bir uydu pikselinin merkezidir; çoğu bitki örtüsü yangınıdır ama sanayi tesisi gibi sabit ısı kaynakları da görünebilir. Aynı yangın birden çok uydu ve noktada yer alabilir.
 
 ## Son 24 Saatin Verileri
-### Son Güncelleme: 2027-01-02 00:57:31 (UTC)
+### Son Güncelleme: 2027-01-02 10:56:55 (UTC)
 
 | Koordinatlar (Enlem, Boylam) | Tarih ve Saat (UTC) | Parlaklık Sıcaklığı (K) | FRP (MW) | Güven Seviyesi | Gündüz/Gece |
 |-----------------------------|----------------|----------|-----|----------------|-------------|
+| [37.18963, 37.39726](https://www.google.com/maps?q=37.18963,37.39726) | 2027-01-02 00:13 | 303.5 | 0.69 | Orta | Gece |
+| [37.29415, 37.15612](https://www.google.com/maps?q=37.29415,37.15612) | 2027-01-02 00:13 | 302.64 | 1.06 | Orta | Gece |
+| [37.35075, 37.16261](https://www.google.com/maps?q=37.35075,37.16261) | 2027-01-02 00:13 | 296.64 | 0.69 | Orta | Gece |
+| [41.24117, 36.46521](https://www.google.com/maps?q=41.24117,36.46521) | 2027-01-02 00:11 | 305.44 | 1.39 | Orta | Gece |
+| [37.33799, 40.80046](https://www.google.com/maps?q=37.33799,40.80046) | 2027-01-02 00:11 | 296.01 | 0.92 | Orta | Gece |
+| [37.91177, 40.42605](https://www.google.com/maps?q=37.91177,40.42605) | 2027-01-02 00:11 | 307.45 | 0.88 | Orta | Gece |
+| [37.91217, 40.42356](https://www.google.com/maps?q=37.91217,40.42356) | 2027-01-02 00:11 | 295.84 | 0.86 | Orta | Gece |
+| [38.63215, 39.29363](https://www.google.com/maps?q=38.63215,39.29363) | 2027-01-02 00:11 | 302.21 | 1.57 | Orta | Gece |
+| [38.65094, 39.76938](https://www.google.com/maps?q=38.65094,39.76938) | 2027-01-02 00:11 | 296.72 | 0.61 | Orta | Gece |
+| [37.29373, 37.15786](https://www.google.com/maps?q=37.29373,37.15786) | 2027-01-01 23:16 | 310.15 | 1.69 | Orta | Gece |
+| [37.93789, 32.53455](https://www.google.com/maps?q=37.93789,32.53455) | 2027-01-01 23:16 | 295.94 | 0.79 | Orta | Gece |
+| [37.35194, 37.16131](https://www.google.com/maps?q=37.35194,37.16131) | 2027-01-01 23:16 | 305.41 | 1.35 | Orta | Gece |
+| [37.33644, 40.80063](https://www.google.com/maps?q=37.33644,40.80063) | 2027-01-01 23:16 | 299.95 | 1.13 | Orta | Gece |
+| [38.63352, 39.29542](https://www.google.com/maps?q=38.63352,39.29542) | 2027-01-01 23:16 | 303.39 | 0.77 | Orta | Gece |
+| [41.24115, 36.46267](https://www.google.com/maps?q=41.24115,36.46267) | 2027-01-01 23:13 | 331.92 | 7.33 | Orta | Gece |
+| [37.91199, 40.4245](https://www.google.com/maps?q=37.91199,40.4245) | 2027-01-01 22:31 | 303.67 | 0.46 | Orta | Gece |
+| [41.24398, 36.45774](https://www.google.com/maps?q=41.24398,36.45774) | 2027-01-01 22:31 | 304.68 | 2.1 | Orta | Gece |
+| [37.91417, 40.42332](https://www.google.com/maps?q=37.91417,40.42332) | 2027-01-01 22:31 | 300.02 | 0.58 | Orta | Gece |
 | [39.04322, 31.6186](https://www.google.com/maps?q=39.04322,31.6186) | 2027-01-01 11:55 | 330.88 | 3.85 | Orta | Gündüz |
-| [37.20053, 35.15364](https://www.google.com/maps?q=37.20053,35.15364) | 2027-01-01 10:55 | 328.38 | 4.49 | Orta | Gündüz |
-| [38.21275, 32.00597](https://www.google.com/maps?q=38.21275,32.00597) | 2027-01-01 10:55 | 330.06 | 4.17 | Orta | Gündüz |
-| [38.65052, 39.76778](https://www.google.com/maps?q=38.65052,39.76778) | 2027-01-01 10:55 | 327.44 | 3.84 | Orta | Gündüz |
-| [38.65071, 39.7688](https://www.google.com/maps?q=38.65071,39.7688) | 2027-01-01 10:55 | 329.47 | 6.25 | Orta | Gündüz |
-| [38.72859, 31.7543](https://www.google.com/maps?q=38.72859,31.7543) | 2027-01-01 10:55 | 334.11 | 2.47 | Orta | Gündüz |
-| [38.73191, 31.75355](https://www.google.com/maps?q=38.73191,31.75355) | 2027-01-01 10:55 | 325.78 | 2.47 | Orta | Gündüz |
-| [39.06524, 31.46494](https://www.google.com/maps?q=39.06524,31.46494) | 2027-01-01 10:55 | 325.05 | 3.01 | Orta | Gündüz |
-| [39.09721, 31.62057](https://www.google.com/maps?q=39.09721,31.62057) | 2027-01-01 10:55 | 339.51 | 4.03 | Orta | Gündüz |
-| [39.10054, 31.6198](https://www.google.com/maps?q=39.10054,31.6198) | 2027-01-01 10:55 | 328.87 | 4.03 | Orta | Gündüz |
-| [41.17706, 32.63662](https://www.google.com/maps?q=41.17706,32.63662) | 2027-01-01 10:55 | 327.82 | 5.38 | Orta | Gündüz |
-| [38.88747, 31.99307](https://www.google.com/maps?q=38.88747,31.99307) | 2027-01-01 10:13 | 335.63 | 2.37 | Orta | Gündüz |
-| [36.71719, 36.20303](https://www.google.com/maps?q=36.71719,36.20303) | 2027-01-01 10:10 | 326.64 | 2.51 | Orta | Gündüz |
 
 ## Yazar
 
